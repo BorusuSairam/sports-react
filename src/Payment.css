@@ -1,0 +1,183 @@
+/* ---------------- WRAPPER ---------------- */
+
+.payment-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  padding: 20px;
+}
+
+/* ---------------- CARD ---------------- */
+
+.payment-card {
+  background: #fff;
+  width: 100%;
+  max-width: 380px; /* slightly flexible */
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------------- TITLE ---------------- */
+
+.payment-card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* ---------------- PRODUCT ---------------- */
+
+.product-box {
+  margin-bottom: 20px;
+}
+
+/* Image */
+.product-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.product-box h4 {
+  margin: 8px 0;
+  color: #222;
+}
+
+.product-box p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.product-box h3 {
+  margin-top: 10px;
+  color: green;
+}
+
+/* ---------------- ADDRESS ---------------- */
+
+.address-input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.address-text {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* ---------------- BUTTON ---------------- */
+
+.cod-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cod-btn:hover {
+  background: #0d47a1;
+}
+
+/* ---------------- GIF ---------------- */
+
+.gif-box {
+  margin-top: 15px;
+}
+
+.gif-box img {
+  width: 120px;
+}
+
+.gif-box p {
+  margin-top: 8px;
+  color: green;
+  font-weight: bold;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+
+  .payment-card {
+    padding: 20px;
+    max-width: 320px;
+  }
+
+  .product-box img {
+    height: 160px;
+  }
+
+  .product-box h4 {
+    font-size: 16px;
+  }
+
+  .product-box p {
+    font-size: 13px;
+  }
+
+  .product-box h3 {
+    font-size: 18px;
+  }
+
+  .cod-btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+/* 📱 Small Mobile */
+@media (max-width: 480px) {
+
+  .payment-card {
+    padding: 15px;
+    max-width: 260px;
+  }
+
+  .product-box img {
+    height: 140px;
+  }
+
+  .address-input {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .cod-btn {
+    font-size: 14px;
+    padding: 9px;
+  }
+
+  .gif-box img {
+    width: 100px;
+  }
+}
+
+/* 💻 Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .payment-card {
+    max-width: 340px;
+  }
+
+  .product-box img {
+    height: 170px;
+  }
+}

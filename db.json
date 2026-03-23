@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1f74",
+      "name": "sai",
+      "email": "",
+      "password": "",
+      "confirm_password": ""
+    },
+    {
+      "id": "d6a3",
+      "name": "BORUSU SAIRAM",
+      "email": "sairamborusu3@gmail.com",
+      "password": "Sairam@123",
+      "confirm_password": "Sairam@123"
+    },
+    {
+      "id": "3fcd",
+      "name": "borusu lokesh",
+      "email": "borusulokesh29@gmail.com",
+      "password": "Lokesh@1234",
+      "confirm_password": "Lokesh@1234"
+    },
+    {
+      "id": "948e",
+      "name": "Teja",
+      "email": "teja3@gmail.com",
+      "password": "Teja@1234",
+      "confirm_password": "Teja@1234"
+    }
+  ]
+}

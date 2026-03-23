@@ -1,0 +1,135 @@
+/* ---------------- NAVBAR ---------------- */
+
+#header {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap; /* important */
+}
+
+/* Logo */
+#logo {
+  width: 110px;
+  height: auto;
+}
+
+/* Nav buttons container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buttons */
+#header button {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 12px;
+  position: relative;
+}
+
+/* Hover underline */
+#header button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #007bff;
+  transition: 0.3s;
+}
+
+#header button:hover::after {
+  width: 100%;
+}
+
+/* Auth section */
+#authentication_field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Auth buttons */
+#authentication_field button:first-child {
+  border: 1px solid #007bff;
+  color: #007bff;
+  border-radius: 5px;
+}
+
+#authentication_field button:last-child {
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+
+/* ---------------- HAMBURGER ---------------- */
+
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 768px) {
+
+  #header {
+    padding: 15px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    display: none; /* hidden by default */
+    margin-top: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  #authentication_field {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  #header button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ---------------- SMALL MOBILE ---------------- */
+
+@media (max-width: 480px) {
+
+  #logo {
+    width: 90px;
+  }
+
+  #header {
+    padding: 10px 15px;
+  }
+
+  #header button {
+    font-size: 14px;
+  }
+}

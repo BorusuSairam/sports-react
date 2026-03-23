@@ -1,0 +1,145 @@
+/* ---------------- WRAPPER ---------------- */
+
+.invoice-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #dce6f5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ---------------- CARD ---------------- */
+
+.invoice-card {
+  background: white;
+  width: 100%;
+  max-width: 750px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* ---------------- HEADER ---------------- */
+
+.invoice-header {
+  text-align: center;
+}
+
+.invoice-header h2 {
+  margin-bottom: 10px;
+}
+
+/* ---------------- PRODUCT ---------------- */
+
+.product-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.product-section img {
+  width: 130px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* ---------------- BILL ---------------- */
+
+.bill-section p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.bill-section h4 {
+  color: #28a745;
+}
+
+/* ---------------- BUTTON ---------------- */
+
+.download-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+
+  .invoice-card {
+    padding: 25px;
+  }
+
+  .product-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .product-section img {
+    width: 100px;
+  }
+
+  .bill-section p {
+    font-size: 14px;
+  }
+
+  .bill-section h4 {
+    font-size: 18px;
+  }
+
+  .download-btn {
+    width: 100%;
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+
+/* 📱 Small Mobile */
+@media (max-width: 480px) {
+
+  .invoice-card {
+    padding: 20px;
+  }
+
+  .invoice-header h2 {
+    font-size: 20px;
+  }
+
+  .product-section img {
+    width: 90px;
+  }
+
+  .bill-section p {
+    font-size: 13px;
+  }
+
+  .bill-section h4 {
+    font-size: 16px;
+  }
+}
+
+/* 💻 Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .invoice-card {
+    max-width: 650px;
+  }
+
+  .product-section img {
+    width: 110px;
+  }
+}
